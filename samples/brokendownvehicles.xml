@@ -14,7 +14,7 @@
       <com:confidentiality>noRestriction</com:confidentiality>
       <com:informationStatus>real</com:informationStatus>
     </sit:headerInformation>
-    <sit:situationRecord xsi:type="sit:VehicleObstruction" id="188977f4-4343-4cc6-9f7a-4f3d13a2f94b_VehicleObstruction" version="2">
+    <sit:situationRecord xsi:type="sit:VehicleObstruction" id="188977f4-4343-4cc6-9f7a-4f3d13a2f94b_VehicleObstruction" version="1">
       <sit:situationRecordCreationTime>2026-10-01T13:47:15+02:00</sit:situationRecordCreationTime>
       <sit:situationRecordVersionTime>2026-10-01T13:47:15+02:00</sit:situationRecordVersionTime>
       <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
@@ -172,7 +172,7 @@
       <sit:vehicleObstructionType>brokenDownVehicle</sit:vehicleObstructionType>
       <!-- end::obstruction[] -->
     </sit:situationRecord>
-    <sit:situationRecord xsi:type="sit:GeneralObstruction" id="188977f4-4343-4cc6-9f7a-4f3d13a2f94b_GeneralObstruction" version="2">
+    <sit:situationRecord xsi:type="sit:GeneralObstruction" id="188977f4-4343-4cc6-9f7a-4f3d13a2f94b_GeneralObstruction" version="1">
       <sit:situationRecordCreationTime>2026-10-01T13:47:15+02:00</sit:situationRecordCreationTime>
       <sit:situationRecordVersionTime>2026-10-01T13:47:15+02:00</sit:situationRecordVersionTime>
       <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>

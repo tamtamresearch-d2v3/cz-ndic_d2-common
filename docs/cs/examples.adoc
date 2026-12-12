@@ -42,7 +42,7 @@ include::{samplesdir}/brokendownvehicles.xml[tags=**]
 ----
 
 Situace::
-Dva záznamy ve verzi 2 s původcem ŘSD (`RSD`): `sit:VehicleObstruction` – porouchané vozidlo (`brokenDownVehicle`)
+Dva záznamy ve verzi 1 s původcem ŘSD (`RSD`): `sit:VehicleObstruction` – porouchané vozidlo (`brokenDownVehicle`)
 a `sit:GeneralObstruction` (`other`). Oba uvádějí zablokovaný jízdní pruh (`trafficConstrictionType` = `lanesBlocked`)
 a v elementu `impact` jeden omezený pruh (`numberOfLanesRestricted`):
 +

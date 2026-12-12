@@ -44,7 +44,7 @@ include::{samplesdir}/brokendownvehicles.xml[tags=**]
 ----
 
 Situation::
-Two records in version 2 from ŘSD (`RSD`): `sit:VehicleObstruction` – a broken-down vehicle (`brokenDownVehicle`) and
+Two records in version 1 from ŘSD (`RSD`): `sit:VehicleObstruction` – a broken-down vehicle (`brokenDownVehicle`) and
 `sit:GeneralObstruction` (`other`). Both state a blocked lane (`trafficConstrictionType` = `lanesBlocked`) and one
 restricted lane in the `impact` element (`numberOfLanesRestricted`):
 +
