@@ -32,6 +32,28 @@ Bodová událost je popsána krátkým úsekem silnice I/20 (asi 10{nbsp}m) meto
 lokace 46501 → 3559, `alertCAffectedDirection` = `aligned`), OpenLR, staničením silnice 20 (192 487–192 497 m),
 úsekem Global Network 2808505 verze 26.06 (7,26 → 8,69{nbsp}%) a průběhem polohy `gmlLineString`.
 
+=== accident-ended.xml – předčasně ukončená nehoda
+
+Nehoda ze vzorku `accident.xml` skončila dříve, než se předpokládalo; poskytovatel ji ukončil novou verzí všech
+záznamů situace.
+
+[source,xml]
+----
+include::{samplesdir}/accident-ended.xml[tags=**]
+----
+
+Situace::
+Všechny tři záznamy situace (`sit:Accident`, `sit:GeneralObstruction`, `sit:RoadOrCarriagewayOrLaneManagement`)
+jsou ve verzi 7 se `situationRecordVersionTime` 1.{nbsp}10.{nbsp}2026 13:52:00; `situationVersionTime` je roven
+tomuto času.
+
+Platnost::
+Konec platnosti `overallEndTime` je roven času verze záznamů (13:52), počátek 12:10 se nemění. Událost tím skončila
+dříve, než uváděla verze 6 (do 15:10).
+
+Poloha::
+Stejná jako ve vzorku `accident.xml`.
+
 === brokendownvehicles.xml – porouchané vozidlo na dálnici
 
 Porouchaný osobní automobil na dálnici D1 mezi km 38,5 a 38,6 ve směru Brno blokuje zpevněnou krajnici.
@@ -42,7 +64,7 @@ include::{samplesdir}/brokendownvehicles.xml[tags=**]
 ----
 
 Situace::
-Dva záznamy ve verzi 2 s původcem ŘSD (`RSD`): `sit:VehicleObstruction` – porouchané vozidlo (`brokenDownVehicle`)
+Dva záznamy ve verzi 1 s původcem ŘSD (`RSD`): `sit:VehicleObstruction` – porouchané vozidlo (`brokenDownVehicle`)
 a `sit:GeneralObstruction` (`other`). Oba uvádějí zablokovaný jízdní pruh (`trafficConstrictionType` = `lanesBlocked`)
 a v elementu `impact` jeden omezený pruh (`numberOfLanesRestricted`):
 +

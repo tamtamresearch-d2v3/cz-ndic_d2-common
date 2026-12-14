@@ -9,4 +9,8 @@ Formát převeden na model DATEX II 3.7 (dříve cz-ndic_d2-common-v1.2 (DATEX I
 * Síť Global Network označena `CZ-RSD-GlobalNetwork`.
 * Změněné měřítko procent (0–100), kód země ALERT-C (`2`) a hodnoty výčtů – viz dokumentace, příloha Historie změn.
 
+Kandidát na vydání RC2 (proti RC1):
+
+* Nový vzorek `accident-ended.xml` (předčasně ukončená událost); opraven vzorek `brokendownvehicles.xml`.
+
 Podrobný popis viz dokumentace formátu (příloha Historie změn dokumentace).

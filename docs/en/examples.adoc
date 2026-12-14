@@ -34,6 +34,28 @@ version 11.0, locations 46501 → 3559, `alertCAffectedDirection` = `aligned`), 
 (192 487–192 497 m), Global Network section 2808505 of version 26.06 (7.26 → 8.69{nbsp}%) and the location path
 `gmlLineString`.
 
+=== accident-ended.xml – accident ended early
+
+The accident of the sample `accident.xml` ended earlier than expected; the provider ended it by a new version of all
+records of the situation.
+
+[source,xml]
+----
+include::{samplesdir}/accident-ended.xml[tags=**]
+----
+
+Situation::
+All three records of the situation (`sit:Accident`, `sit:GeneralObstruction`,
+`sit:RoadOrCarriagewayOrLaneManagement`) are in version 7 with `situationRecordVersionTime` 1{nbsp}October 2026
+13:52:00; `situationVersionTime` equals this time.
+
+Validity::
+The end of validity `overallEndTime` equals the version time of the records (13:52), the start 12:10 does not
+change. The event has thus ended earlier than given in version 6 (until 15:10).
+
+Location::
+The same as in the sample `accident.xml`.
+
 === brokendownvehicles.xml – broken-down vehicle on a motorway
 
 A broken-down car on motorway D1 between km 38.5 and 38.6 towards Brno blocks the hard shoulder.
@@ -44,7 +66,7 @@ include::{samplesdir}/brokendownvehicles.xml[tags=**]
 ----
 
 Situation::
-Two records in version 2 from ŘSD (`RSD`): `sit:VehicleObstruction` – a broken-down vehicle (`brokenDownVehicle`) and
+Two records in version 1 from ŘSD (`RSD`): `sit:VehicleObstruction` – a broken-down vehicle (`brokenDownVehicle`) and
 `sit:GeneralObstruction` (`other`). Both state a blocked lane (`trafficConstrictionType` = `lanesBlocked`) and one
 restricted lane in the `impact` element (`numberOfLanesRestricted`):
 +
